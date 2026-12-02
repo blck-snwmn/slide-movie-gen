@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@remotion/cli": "4.0.547",
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.10",
     "@types/react": "19.3.0",
     "markdown-it": "15.0.3",
     "markdown-it-front-matter": "0.2.4",
