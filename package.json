@@ -16,19 +16,19 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "dependencies": {
     "@marp-team/marp-cli": "4.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@remotion/cli": "4.0.538",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
+    "@remotion/cli": "4.0.547",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "markdown-it": "15.0.3",
     "markdown-it-front-matter": "0.2.4",
-    "remotion": "4.0.538",
+    "remotion": "4.0.547",
     "typescript": "7.0.2"
   }
 }
